@@ -1,5 +1,5 @@
-// Pump.fun 6H paper bot (Dec 17 round): join only fresh launches
-// where the creator staked real money and outsiders followed, take
+// Pump.fun 6H paper sprint bot (Dec 17): join only fresh launches
+// where the creator staked real SOL and outsiders followed, take
 // profits on a ladder, cut fast on creator dump or drawdown.
 // Deterministic: no clock, no randomness, sorted iteration.
 import {
